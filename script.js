@@ -32,6 +32,13 @@ const showToast = (message, type = 'success', action = null) => {
 };
 
 
+/* Como o cliente quer receber (entrega ou retirada): vem do link
+   ?receber=entrega / ?receber=retirada e fica salvo para o checkout. */
+try {
+  const modoReceber = new URLSearchParams(window.location.search).get('receber');
+  if (modoReceber === 'retirada' || modoReceber === 'entrega') localStorage.setItem('droga_g_receber', modoReceber);
+} catch (e) {}
+
 const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
 const navBar = document.querySelector('.nav-bar');
 const menuOverlay = document.querySelector('.menu-overlay');
@@ -642,6 +649,17 @@ if (cartPageContainer) {
 
   renderCart();
 
+  /* Modo salvo (?receber=): se o cliente veio pelo cartao de retirada
+     ou pelo banner de entrega, o checkout ja abre nesse modo. O
+     controlado continua forcando retirada, em sincronizarModoEntrega. */
+  try {
+    const modoSalvo = localStorage.getItem('droga_g_receber');
+    if (modoSalvo === 'retirada' || modoSalvo === 'entrega') {
+      const alvo = document.querySelector('input[name="entrega"][value="' + (modoSalvo === 'retirada' ? 'Retirada na loja' : 'Entrega') + '"]');
+      if (alvo) alvo.checked = true;
+    }
+  } catch (e) {}
+
   // retirada x entrega: esconde os campos de endereco quando for retirada
   const sincronizarModoEntrega = () => {
     const sel = document.querySelector('input[name="entrega"]:checked');
@@ -785,7 +803,7 @@ document.querySelectorAll('a[href="#"]').forEach(link => {
        com "Conteudo em atualizacao" por cima do correto. */
     if (link.hasAttribute('data-add-lista')) return;
     const t = link.textContent.trim();
-    if (t.includes('Rastrear')) showToast('Rastreamento em breve.', 'info');
+    if (t.includes('Rastrear')) { window.open('https://wa.me/5531971716274?text=' + encodeURIComponent('Olá! Quero acompanhar meu pedido feito pelo site. Qual o status dele?'), '_blank'); }
     else if (t.includes('Tele Entrega')) showToast('Entrega grátis em Santa Terezinha para pedidos a partir de R$ 10. Demais bairros: consulte no WhatsApp.', 'info');
     else if (t.includes('Blog')) showToast('Blog em construção.', 'info');
     else if (t.includes('Trabalhe')) showToast('Envie currículo pelo formulário de contato.', 'info');
