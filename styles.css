@@ -2827,3 +2827,8 @@
 @media (min-width: 769px) {
     .top-bar-info { display: inline-flex; align-items: center; gap: 6px; color: #ffffff; font-size: 0.85rem; white-space: nowrap; }
 }
+
+/* Aviso do filtro de controlados (2026-12-06): so aparece quando o filtro
+   "Controlados" esta ativo; some nos outros filtros. */
+.filter-aviso { margin-top: 12px; font-size: 0.85rem; line-height: 1.45; color: #9a3412; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px; padding: 10px 12px; }
+.filter-aviso i { margin-right: 6px; }
