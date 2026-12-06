@@ -2813,3 +2813,17 @@
   .prateleira-trilho { gap: 10px; }
   .product-card .product-image-placeholder { min-height: 90px !important; }
 }
+
+/* --- UNIFICACAO DESKTOP (2026-12-06): no PC o menu e a faixa de beneficios
+   repetiam a mesma informacao (Farmacia Popular, entrega, atendimento).
+   No PC a faixa some e a informacao unica dela vai para a barra superior
+   (entrega gratis + horarios) e para o menu (Enviar receita). No celular a
+   faixa continua como carrossel, porque la o menu fica no hamburger. */
+@media (min-width: 769px) {
+    .beneficios-bar { display: none; }
+    .hero-buttons .btn-whatsapp { flex: 0 0 auto; }
+}
+.top-bar-info { display: none; }
+@media (min-width: 769px) {
+    .top-bar-info { display: inline-flex; align-items: center; gap: 6px; color: #ffffff; font-size: 0.85rem; white-space: nowrap; }
+}
