@@ -2710,3 +2710,54 @@
         text-overflow: clip;
     }
 }
+
+
+/* Correcao mobile 2026-12-06 — piso 12px rotulos, 14px texto, 16px campos */
+@media (max-width: 768px) {
+  /* Home — os menores primeiro */
+  .product-brand { font-size: 0.75rem !important; }      /* era 0.6rem = 9,6px */
+  .icon-badge { font-size: 0.75rem !important; min-height: 18px; min-width: 18px; } /* era 0.62rem */
+  .product-installment { font-size: 0.8rem !important; } /* era 0.65rem = 10,4px */
+  .hero-pill { font-size: 0.75rem !important; }          /* era 0.66rem = 10,56px */
+  .product-badge { font-size: 0.75rem !important; }      /* era 0.66rem */
+  .product-price-old { font-size: 0.8rem !important; }   /* era 0.68rem = 10,88px */
+  .beneficio-item span { font-size: 0.8rem !important; } /* era 0.7rem = 11,2px */
+  .beneficio-item strong { font-size: 0.875rem !important; } /* era 0.84rem */
+  .toast-texto { font-size: 0.875rem !important; }       /* era 0.74rem */
+  .toast-acao { font-size: 0.8125rem !important; }       /* era 0.72rem */
+  .entrega-cartao-texto span { font-size: 0.875rem !important; }
+  .entrega-cartao-texto strong { font-size: 0.875rem !important; }
+  .top-bar .container a,
+  .top-bar-store { font-size: 0.875rem !important; }     /* era 0.78rem */
+  .product-name { font-size: 0.875rem !important; }      /* era 0.82rem */
+  .product-qty-display { font-size: 0.875rem !important; }
+  .copyright { font-size: 0.875rem !important; }         /* era 0.8rem */
+
+  /* Modal de bairros */
+  .modal-aviso p { font-size: 0.875rem !important; }
+  .lista-bairros-inline li,
+  .modal-bairros-loja { font-size: 0.875rem !important; }
+  .modal-bairros-sub { font-size: 0.875rem !important; }
+
+  /* Outros componentes */
+  .menu-fixo-inferior a { font-size: 0.75rem !important; } /* era 0.64rem = 10,24px */
+  .tab-item { font-size: 0.75rem !important; }            /* era 0.66rem */
+  .categoria-round-label { font-size: 0.75rem !important; } /* era 0.68rem */
+  .prod-add-sub, .prod-sku, .prod-codigo-barras,
+  .prod-qty-sub, .prod-estoque,
+  .prod-add-label, .prod-fav-label,
+  .produto-modal-categoria, .prod-qty-label { font-size: 0.75rem !important; }
+
+  /* Formulários — 16px evita zoom do iOS ao focar */
+  .form-label { font-size: 0.875rem !important; }
+  .form-input, .form-select { font-size: 1rem !important; }
+  .form-hint, .form-erro { font-size: 0.8125rem !important; }
+  .campo-erro { font-size: 0.8125rem !important; }
+
+  .beneficios-group p { font-size: 0.875rem !important; }
+  .beneficios-group li { font-size: 0.8125rem !important; }
+  .beneficios-group h3 { font-size: 0.875rem !important; }
+  .bairro-card .bairro-tempo { font-size: 0.8125rem !important; }
+  .bairro-card p { font-size: 0.875rem !important; }
+}
+
