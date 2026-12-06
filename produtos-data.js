@@ -22,7 +22,7 @@ window.DROGAG_PRODUTOS = [
     preco: 24.5,
     categoria: "medicamentos",
     tarja: "tarja_vermelha",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/medicamentos/AAS_100MG_30.webp"
   },
   {
     sku: "AAS_PROTECT_100MG_30",
@@ -48,7 +48,7 @@ window.DROGAG_PRODUTOS = [
     preco: 7.5,
     categoria: "medicamentos",
     tarja: "tarja_vermelha",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/medicamentos/AZITROMICINA_500MG_5.webp"
   },
   {
     sku: "DOXICICLINA_100MG",
@@ -122,7 +122,7 @@ window.DROGAG_PRODUTOS = [
     preco: 16.9,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/ABS_DRY_GERIAT.webp"
   },
   {
     sku: "ABS_FLEEN_3UN",
@@ -138,7 +138,7 @@ window.DROGAG_PRODUTOS = [
     preco: 11.9,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/ABS_INTERNO_OB_MED_8UN.webp"
   },
   {
     sku: "ABS_INTIMUS_14UN",
@@ -154,7 +154,7 @@ window.DROGAG_PRODUTOS = [
     preco: 10.5,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/ABS_INTIMUS_INTERNO_MEDIO_8UN.webp"
   },
   {
     sku: "ABS_INTIMUS_INTERNO_MINI_8UN",
@@ -162,7 +162,7 @@ window.DROGAG_PRODUTOS = [
     preco: 10.9,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/ABS_INTIMUS_INTERNO_MINI_8UN.webp"
   },
   {
     sku: "ABS_INTIMUS_INTERNO_SUPER_8UN",
@@ -170,7 +170,7 @@ window.DROGAG_PRODUTOS = [
     preco: 10.9,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/ABS_INTIMUS_INTERNO_SUPER_8UN.webp"
   },
   {
     sku: "ABS_INTIMUS_NOT_16UN",
@@ -178,7 +178,7 @@ window.DROGAG_PRODUTOS = [
     preco: 16.5,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/ABS_INTIMUS_NOT_16UN.webp"
   },
   {
     sku: "ABS_INTIMUS_NOTURNO_SUAVE",
@@ -186,7 +186,7 @@ window.DROGAG_PRODUTOS = [
     preco: 9.5,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/ABS_INTIMUS_NOTURNO_SUAVE.webp"
   },
   {
     sku: "ABS_INTIMUS_NOTURNO_CAB",
@@ -202,7 +202,7 @@ window.DROGAG_PRODUTOS = [
     preco: 5.5,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/ABS_INTIMUS_TP_SUAVE_8UN.webp"
   },
   {
     sku: "A_SAUDE_MULHER_SUSP_150ML",
@@ -210,7 +210,7 @@ window.DROGAG_PRODUTOS = [
     preco: 16.5,
     categoria: "higiene",
     tarja: "tarja_livre",
-    imagem: "img/caixa-drogag.webp"
+    imagem: "img/banco/higiene/A_SAUDE_MULHER_SUSP_150ML.webp"
   },
 
   // === DERMOCOSMÉTICOS ===
@@ -229,11 +229,11 @@ window.DROGAG_PRODUTOS = [
 
   // --- MEDICAMENTOS (venda livre / tarja vermelha) ---
   { sku: "DIPIRONA_1G_PRATI_30", nome: "DIPIRONA SÓDICA 1G GENÉRICO PRATI C/30", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/analg-sico-e-antit-rmico-dipirona-1g-gen-rico-prati-donaduzz.webp" },
-  { sku: "DIPIRONA_500MG_GOTAS_20ML", nome: "DIPIRONA 500MG/ML GENÉRICO EMS GOTAS 20ML", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/caixa-drogag.webp" },
+  { sku: "DIPIRONA_500MG_GOTAS_20ML", nome: "DIPIRONA 500MG/ML GENÉRICO EMS GOTAS 20ML", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/DIPIRONA_500MG_GOTAS_20ML.webp" },
   { sku: "NOVALGINA_FLASH_1G_8", nome: "NOVALGINA FLASH 1G C/8 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/analg-sico-novalgina-flash-dipirona-1g-cafe-na-130mg-8-compr.webp" },
   { sku: "PARACETAMOL_750MG_CIMED_20", nome: "PARACETAMOL 750MG GENÉRICO CIMED C/20", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/analg-sico-e-antit-rmico-paracetamol-750mg-gen-rico-cimed-20.webp" },
   { sku: "IBUPROFENO_600MG_10_CAPS", nome: "IBUPROFENO 600MG GENÉRICO ALTHAIA C/10 CÁPSULAS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/caixa-drogag.webp" },
-  { sku: "DORFLEX_UNO_20", nome: "DORFLEX UNO DIPIONA 1G C/20 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/caixa-drogag.webp" },
+  { sku: "DORFLEX_UNO_20", nome: "DORFLEX UNO DIPIONA 1G C/20 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/DORFLEX_UNO_20.webp" },
   { sku: "LISADOR_DIP_1G_20", nome: "LISADOR DIP DIPIONA MONOIDRATADA 1G C/20", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/lisador-dip-dipirona-monoidratada-1g-20-comprimidos.webp" },
   { sku: "DIPIRONA_1G_30_PRATI", nome: "DIPIRONA 1G 30 COMPRIMIDOS GENÉRICO PRATI", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/dipirona-1g-30-comprimidos-g-nerico-prati-donaduzzi.webp" },
   { sku: "DIPIRONA_500MG_10_NOVA", nome: "DIPIRONA 500MG GENÉRICO NOVA QUÍMICA C/10", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/dipirona-500mg-10-comprimidos-gen-rico-nova-qu-mica.webp" },
@@ -251,7 +251,7 @@ window.DROGAG_PRODUTOS = [
   { sku: "ACICLOVIR_200MG_SANDOZ_50", nome: "ACICLOVIR 200MG GENÉRICO SANDOZ C/50 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/caixa-drogag.webp" },
   { sku: "SERTRALINA_50MG_ZOLOFT_30", nome: "SERTRALINA 50MG ZOLOFT C/30 COMPRIMIDOS", categoria: "controlados", tarja: "tarja_vermelha_c1", imagem: "img/caixa-drogag.webp" },
   { sku: "LORATADINA_10MG_CIMED_12", nome: "LORATADINA 10MG GENÉRICO CIMED C/12 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/genericos/antial-rgico-loratadina-10mg-gen-rico-cimed-12-comprimidos.webp" },
-  { sku: "DICLOFENACO_50MG_SODIX_20", nome: "DICLOFENACO SÓDICO 50MG SODIX C/20 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/caixa-drogag.webp" },
+  { sku: "DICLOFENACO_50MG_SODIX_20", nome: "DICLOFENACO SÓDICO 50MG SODIX C/20 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/banco/medicamentos/DICLOFENACO_50MG_SODIX_20.webp" },
   { sku: "NIMESULIDA_100MG_NIMESILAM_12", nome: "NIMESULIDA 100MG NIMESILAM C/12 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/caixa-drogag.webp" },
   { sku: "OMEPRAZOL_20MG_OMENAX_56", nome: "OMEPRAZOL 20MG OMENAX C/56 CÁPSULAS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/caixa-drogag.webp" },
   { sku: "ESOMEPRAZOL_40MG_GAESO_28", nome: "ESOMEPRAZOL 40MG GAESO C/28 COMPRIMIDOS", categoria: "medicamentos", tarja: "tarja_vermelha", imagem: "img/caixa-drogag.webp" },
@@ -265,7 +265,7 @@ window.DROGAG_PRODUTOS = [
 
   // --- VITAMINAS E SUPLEMENTOS ---
   { sku: "VITAMINA_C_1G_ATIVDAY_10", nome: "VITAMINA C 1G ATIVDAY EFERVESCENTE C/10", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/vitamina-c-1g-ativday-10-comprimidos.webp" },
-  { sku: "VITAMINA_C_1000MG_FDC_100", nome: "VITAMINA C 1000MG FDC C/100 COMPRIMIDOS", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
+  { sku: "VITAMINA_C_1000MG_FDC_100", nome: "VITAMINA C 1000MG FDC C/100 COMPRIMIDOS", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/VITAMINA_C_1000MG_FDC_100.webp" },
   { sku: "VITAMINA_C_1000MG_BIOROOTS_30", nome: "VITAMINA C 1000MG BIOROOTS C/30 COMPRIMIDOS", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/vitamina-c-1000mg-bioroots-30-comprimidos.webp" },
   { sku: "VITAMINA_C_1000MG_60_DOSES", nome: "VITAMINA C 1000MG C/60 DOSES", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/vitamina-c-1000mg-60-doses.webp" },
   { sku: "VITAMINA_C_ATIVDAY_30_EFERV", nome: "VITAMINA C 1G ATIVDAY C/30 EFERVESCENTES", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/ativday-vitamina-c-1g-30-comprimidos-efervescentes.webp" },
@@ -279,7 +279,7 @@ window.DROGAG_PRODUTOS = [
   { sku: "VITAMINA_B12_LIQUIDA_30ML", nome: "VITAMINA B12 LÍQUIDA 30ML", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/vitamina-b12-l-quida-30ml.webp" },
   { sku: "VITAMINA_E_30_CAPS_DAUF", nome: "VITAMINA E 30 CÁPSULAS DAUF", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/suplemento-alimentar-dauf-vitamina-e-30-c-psulas.webp" },
   { sku: "VITAMINA_C_BE_BETTER_100", nome: "VITAMINA C 1000MG BE BETTER C/100 COMPRIMIDOS", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/vita-vitamina-c-be-better-1000mg-100-comprimidos-revestidos.webp" },
-  { sku: "VITAMINA_C_ZINCO_ATIVDAY_10", nome: "VITAMINA C 1G + ZINCO ATIVDAY C/10 EFERVESCENTES", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
+  { sku: "VITAMINA_C_ZINCO_ATIVDAY_10", nome: "VITAMINA C 1G + ZINCO ATIVDAY C/10 EFERVESCENTES", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/VITAMINA_C_ZINCO_ATIVDAY_10.webp" },
   { sku: "VITAMINA_C_ATIVDAY_INF_GOTAS_20ML", nome: "VITAMINA C ATIVDAY INFANTIL GOTAS 20ML", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/vitamina-c-ativday-infantil-gotas-20ml.webp" },
   { sku: "VITA_POWER_MULHER_70", nome: "VITA POWER MULHER C/70 COMPRIMIDOS", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/banco/vitaminas/vitamina-power-vita-mulher-70-comprimidos-revestidos.webp" },
   { sku: "VITA_POWER_LTCIO_600MG_60", nome: "VITA POWER L-TIOCINA 600MG C/60 COMPRIMIDOS", categoria: "vitaminas", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
@@ -287,19 +287,19 @@ window.DROGAG_PRODUTOS = [
 
   // --- HIGIENE ---
   { sku: "CREME_DENTAL_SENSODYNE_CLINICAL_66G", nome: "CREME DENTAL SENSODYNE CLINICAL WHITE 66G", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/creme-dental-sensodyne-clinical-white-66g.webp" },
-  { sku: "CREME_DENTAL_SENSODYNE_CLINICAL_100G", nome: "CREME DENTAL SENSODYNE CLINICAL WHITE C/FLÚOR 100G", categoria: "higiene", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
-  { sku: "CREME_DENTAL_SENSODYNE_ORIG_90G", nome: "CREME DENTAL SENSODYNE ORIGINAL 90G", categoria: "higiene", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
+  { sku: "CREME_DENTAL_SENSODYNE_CLINICAL_100G", nome: "CREME DENTAL SENSODYNE CLINICAL WHITE C/FLÚOR 100G", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/CREME_DENTAL_SENSODYNE_CLINICAL_100G.webp" },
+  { sku: "CREME_DENTAL_SENSODYNE_ORIG_90G", nome: "CREME DENTAL SENSODYNE ORIGINAL 90G", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/CREME_DENTAL_SENSODYNE_ORIG_90G.webp" },
   { sku: "CREME_DENTAL_SENSODYNE_GENGIVAS_100G", nome: "CREME DENTAL SENSODYNE SENSIBILIDADE E GENGIVAS 100G", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/creme-dental-sensodyne-sensibilidade-e-gengivas-100g.webp" },
   { sku: "CREME_DENTAL_SENSODYNE_PROTECAO_20G", nome: "CREME DENTAL SENSODYNE PROTEÇÃO COMPLETA ULTRA 20G", categoria: "higiene", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
-  { sku: "ESCova_ORALB_123_3U", nome: "ESCÓVA DENTAL ORAL-B 123 C/3 UNIDADES", categoria: "higiene", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
-  { sku: "ESCova_ORALB_COMPLETE_3U", nome: "ESCÓVA DENTAL ORAL-B COMPLETE C/3 UNIDADES", categoria: "higiene", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
+  { sku: "ESCova_ORALB_123_3U", nome: "ESCÓVA DENTAL ORAL-B 123 C/3 UNIDADES", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/ESCova_ORALB_123_3U.webp" },
+  { sku: "ESCova_ORALB_COMPLETE_3U", nome: "ESCÓVA DENTAL ORAL-B COMPLETE C/3 UNIDADES", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/ESCova_ORALB_COMPLETE_3U.webp" },
   { sku: "ESCova_ORALB_ULTRAMACIA_3U", nome: "ESCÓVA DENTAL ORAL-B ULTRAMACIA SENSITIVE C/3", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/escova-dental-oral-b-ultramacia-sensitive-iconic-3-unidades.webp" },
   { sku: "SENSODYNE_RAPIDO_ALIVIO_3U", nome: "SENSODYNE RÁPIDO ALÍVIO CREME DENTAL C/3 UNIDADES", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/sensodyne-r-pido-alivio-creme-dental-3-unidades.webp" },
   { sku: "ESCova_ORALB_ELETRICA_INFANTIL", nome: "ESCÓVA DENTAL ORAL-B ELÉTRICA INFANTIL 1 UNIDADE", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/escova-dental-oral-b-el-trica-infantil-1-unidade.webp" },
-  { sku: "ESCova_ORALB_ELETRICA_BIVOLT", nome: "ESCÓVA DENTAL ORAL-B ELÉTRICA X BIVOLT 1 UNIDADE", categoria: "higiene", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
+  { sku: "ESCova_ORALB_ELETRICA_BIVOLT", nome: "ESCÓVA DENTAL ORAL-B ELÉTRICA X BIVOLT 1 UNIDADE", categoria: "higiene", tarja: "tarja_livre", imagem: "img/banco/higiene/ESCova_ORALB_ELETRICA_BIVOLT.webp" },
 
   // --- DERMOCOSMÉTICOS ---
-  { sku: "PROTETOR_DAU_FPS60_200ML", nome: "PROTETOR SOLAR DAUF FPS60 200ML", categoria: "dermocosmeticos", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
+  { sku: "PROTETOR_DAU_FPS60_200ML", nome: "PROTETOR SOLAR DAUF FPS60 200ML", categoria: "dermocosmeticos", tarja: "tarja_livre", imagem: "img/banco/dermocosmeticos/PROTETOR_DAU_FPS60_200ML.webp" },
   { sku: "PROTETOR_DAU_FPS60_500ML", nome: "PROTETOR SOLAR DAUF FPS60 500ML", categoria: "dermocosmeticos", tarja: "tarja_livre", imagem: "img/caixa-drogag.webp" },
   { sku: "PROTETOR_DAU_FPS30_200ML", nome: "PROTETOR SOLAR DAUF FPS30 200ML", categoria: "dermocosmeticos", tarja: "tarja_livre", imagem: "img/banco/dermocosmeticos/protetor-solar-dauf-fps30-200ml.webp" },
   { sku: "PROTETOR_DAU_FPS30_500ML", nome: "PROTETOR SOLAR DAUF FPS30 500ML", categoria: "dermocosmeticos", tarja: "tarja_livre", imagem: "img/banco/dermocosmeticos/protetor-solar-dauf-fps30-500ml.webp" },
