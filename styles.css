@@ -2736,7 +2736,8 @@
   /* Modal de bairros */
   .modal-aviso p { font-size: 0.875rem !important; }
   .lista-bairros-inline li,
-  .modal-bairros-loja { font-size: 0.875rem !important; }
+  .modal-bairros-loja,
+  .modal-bairros-rodape p { font-size: 0.875rem !important; }
   .modal-bairros-sub { font-size: 0.875rem !important; }
 
   /* Outros componentes */
@@ -2832,3 +2833,11 @@
    "Controlados" esta ativo; some nos outros filtros. */
 .filter-aviso { margin-top: 12px; font-size: 0.85rem; line-height: 1.45; color: #9a3412; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px; padding: 10px 12px; }
 .filter-aviso i { margin-right: 6px; }
+
+/* Correcao mobile 2026-12-06 — grades 1fr 1fr de contato.html e lojas.html
+   empilham no celular; no desktop continuam duas colunas */
+.contato-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.loja-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start; }
+@media (max-width: 768px) {
+    .contato-grid, .loja-grid { grid-template-columns: 1fr; gap: 25px; }
+}
