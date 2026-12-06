@@ -134,6 +134,19 @@ const filterButtons = document.querySelectorAll('.products-filter-btn');
 
 const applyCategoryFilter = () => {
   filtrarCardsCombinado();
+  /* Aviso dos controlados + quantidade em cada botao do filtro.
+     A contagem vem dos dados (DROGAG_PRODUTOS), nao dos cards da
+     pagina, porque o catalogo carrega em paginas de 24. */
+  const avisoControlados = document.querySelector('[data-aviso-controlados]');
+  if (avisoControlados) avisoControlados.hidden = categoriaAtiva() !== 'controlados';
+  try {
+    const dados = window.DROGAG_PRODUTOS || [];
+    filterButtons.forEach(b => {
+      const cat = b.getAttribute('data-filter-category');
+      const n = cat === 'all' ? dados.length : dados.filter(p => p.categoria === cat).length;
+      if (n > 0 && !b.textContent.includes('(')) b.textContent = b.textContent.trim() + ' (' + n + ')';
+    });
+  } catch (e) {}
   const grid = document.querySelector('.products-main .product-grid') || document.querySelector('.product-grid');
   if (grid) {
     const topo = grid.getBoundingClientRect().top + window.pageYOffset - 110;
@@ -162,6 +175,10 @@ if (filterButtons.length) {
       applyCategoryFilter();
     }
   }
+  /* Mostra as quantidades nos botoes do filtro ja no carregamento,
+     mesmo sem ninguem clicar (applyCategoryFilter so roda no clique
+     ou com ?categoria= na URL). */
+  applyCategoryFilter();
 }
 
 const homeCategoryChips = document.querySelectorAll('.section-categories .category-chip[data-target-category]');
