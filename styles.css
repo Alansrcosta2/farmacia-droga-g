@@ -2761,3 +2761,55 @@
   .bairro-card p { font-size: 0.875rem !important; }
 }
 
+
+/* Revisao mobile 2026-12-06 — aproveitar a tela, sem exagero */
+@media (max-width: 768px) {
+  /* Hero mais compacto: titulo menor, menos espaco vazio */
+  .hero-text h1 { font-size: 1.45rem !important; line-height: 1.2; margin-bottom: 8px; }
+  .hero-text p { font-size: 0.95rem !important; margin-bottom: 14px; }
+  .banner-slide.hero-banner { padding: 14px 0 20px !important; }
+  .banner-slide--cor { padding: 12px 0 10px !important; }
+  .banner-generico h2 { font-size: 1.15rem !important; }
+  .banner-generico p { font-size: 0.9rem !important; }
+  .hero-buttons .btn { padding: 12px 16px; min-height: 44px; }
+  .section { padding: 20px 0 !important; }
+  .section-header { margin-bottom: 14px !important; }
+  .section-title { font-size: 1.3rem !important; }
+  .prateleira-titulo { font-size: 1.2rem !important; }
+
+  /* Prateleira: grade de 2 colunas no celular, em vez de 1 card e meio
+     rolando pro lado — cabem 4-6 produtos na tela de uma vez */
+  .prateleira-trilho {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    overflow: visible !important;
+    padding: 4px 2px 8px;
+    scroll-snap-type: none;
+  }
+  .prateleira-trilho .product-card {
+    flex: none !important;
+    max-width: none !important;
+    width: 100%;
+    padding: 12px !important;
+  }
+  .product-card .product-image-placeholder { min-height: 100px !important; padding: 8px !important; }
+  .product-card .product-name { font-size: 0.85rem !important; min-height: 40px !important; }
+  .product-card .product-price { font-size: 1rem !important; }
+  .product-card .btn { font-size: 0.85rem !important; padding: 11px 10px !important; min-height: 44px; }
+
+  /* Categorias: cabem mais por linha */
+  .categoria-round { width: 76px !important; }
+  .categoria-round-img { width: 76px !important; height: 76px !important; }
+  .categoria-round-row { gap: 12px !important; }
+
+  /* Beneficios e rodape mais compactos */
+  .beneficio-item { min-width: 160px !important; }
+  .footer { padding: 28px 0 90px !important; margin-top: 28px !important; }
+  .newsletter { padding: 18px 14px !important; }
+}
+@media (max-width: 420px) {
+  .hero-text h1 { font-size: 1.35rem !important; }
+  .prateleira-trilho { gap: 10px; }
+  .product-card .product-image-placeholder { min-height: 90px !important; }
+}
