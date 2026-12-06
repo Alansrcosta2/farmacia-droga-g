@@ -32,7 +32,7 @@
       '  <div style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:28px 20px;backdrop-filter:blur(6px)">',
       '    <div style="font-size:1.375rem;font-weight:700;margin-bottom:8px">Site em construção</div>',
       '    <p style="opacity:1;font-size:1.0625rem;line-height:1.55;margin:0 0 20px">Estamos preparando a loja online. Em breve você consegue consultar e pedir por aqui.</p>',
-      '    <p style="opacity:1;font-size:1.0625rem;margin:0 0 18px">Precisa agora?<br><a href="https://wa.me/5531971716274" style="color:#FFC400;font-weight:700;font-size:1.375rem">(31) 97171-6274</a></p>',
+      '    <p style="opacity:1;font-size:1.0625rem;margin:0 0 18px">Precisa agora?<br><a href="https://wa.me/5531971716274" style="color:#FFC400;font-weight:700;font-size:1.375rem;display:inline-block;padding:8px 6px;line-height:1.4">(31) 97171-6274</a></p>',
       '    <details style="text-align:left;font-size:1rem;opacity:1">',
       '      <summary style="cursor:pointer">Acesso interno</summary>',
       '      <input id="dgCodigo" type="password" placeholder="Código de acesso" autocomplete="off"',
