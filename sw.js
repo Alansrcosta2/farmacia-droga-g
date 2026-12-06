@@ -11,7 +11,7 @@
  * ver um site congelado com preço antigo.
  */
 
-const VERSAO = 'drogag-v14';
+const VERSAO = 'drogag-v15';
 const CACHE_IMAGENS = VERSAO + '-img';
 const CACHE_PAGINAS = VERSAO + '-pag';
 
