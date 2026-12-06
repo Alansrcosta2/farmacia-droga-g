@@ -22,27 +22,27 @@
       'position:fixed', 'inset:0', 'z-index:999999',
       'background:linear-gradient(160deg,#00A651 0%,#0066CC 100%)',
       'display:flex', 'align-items:center', 'justify-content:center',
-      'padding:24px', 'font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif'
+      'padding:16px', 'font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif'
     ].join(';');
 
     tela.innerHTML = [
-      '<div style="max-width:420px;width:100%;text-align:center;color:#fff">',
-      '  <div style="font-size:2.5rem;font-weight:800;margin-bottom:6px">DROGA <span style="color:#FFC400">G</span></div>',
-      '  <div style="opacity:1;font-size:1.125rem;margin-bottom:28px">Santa Terezinha - Belo Horizonte</div>',
-      '  <div style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:32px 24px;backdrop-filter:blur(6px)">',
-      '    <div style="font-size:1.5rem;font-weight:700;margin-bottom:8px">Site em construção</div>',
-      '    <p style="opacity:1;font-size:1.125rem;line-height:1.6;margin:0 0 20px">Estamos preparando a loja online. Em breve você consegue consultar e pedir por aqui.</p>',
-      '    <p style="opacity:1;font-size:1.125rem;margin:0 0 22px">Precisa agora?<br><a href="https://wa.me/5531971716274" style="color:#FFC400;font-weight:700;font-size:1.375rem">(31) 97171-6274</a></p>',
-      '    <details style="text-align:left;font-size:1rem;opacity:1">',
+      '<div style="max-width:560px;width:100%;text-align:center;color:#fff">',
+      '  <div style="font-size:3rem;font-weight:800;margin-bottom:6px">DROGA <span style="color:#FFC400">G</span></div>',
+      '  <div style="opacity:1;font-size:1.25rem;margin-bottom:28px">Santa Terezinha - Belo Horizonte</div>',
+      '  <div style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:36px 24px;backdrop-filter:blur(6px)">',
+      '    <div style="font-size:1.75rem;font-weight:700;margin-bottom:8px">Site em construção</div>',
+      '    <p style="opacity:1;font-size:1.25rem;line-height:1.6;margin:0 0 20px">Estamos preparando a loja online. Em breve você consegue consultar e pedir por aqui.</p>',
+      '    <p style="opacity:1;font-size:1.25rem;margin:0 0 22px">Precisa agora?<br><a href="https://wa.me/5531971716274" style="color:#FFC400;font-weight:700;font-size:1.625rem">(31) 97171-6274</a></p>',
+      '    <details style="text-align:left;font-size:1.125rem;opacity:1">',
       '      <summary style="cursor:pointer">Acesso interno</summary>',
       '      <input id="dgCodigo" type="password" placeholder="Código de acesso" autocomplete="off"',
-      '             style="width:100%;box-sizing:border-box;margin-top:10px;padding:13px;font-size:17px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.15);color:#fff">',
+      '             style="width:100%;box-sizing:border-box;margin-top:10px;padding:13px;font-size:18px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.15);color:#fff">',
       '      <button id="dgEntrar" type="button"',
-      '              style="width:100%;margin-top:9px;padding:14px;font-size:18px;border:0;border-radius:8px;background:#FFC400;color:#0b3d24;font-weight:800;cursor:pointer">Entrar</button>',
-      '      <p id="dgErro" style="display:none;color:#ffd7d7;font-size:1rem;margin:10px 0 0">Código errado.</p>',
+      '              style="width:100%;margin-top:9px;padding:14px;font-size:20px;border:0;border-radius:8px;background:#FFC400;color:#0b3d24;font-weight:800;cursor:pointer">Entrar</button>',
+      '      <p id="dgErro" style="display:none;color:#ffd7d7;font-size:1.125rem;margin:10px 0 0">Código errado.</p>',
       '    </details>',
       '  </div>',
-      '  <p style="opacity:1;font-size:1rem;margin-top:22px">(31) 3476-2473 · Rua Julita Nogueira Soares, 610</p>',
+      '  <p style="opacity:1;font-size:1.125rem;margin-top:22px">(31) 3476-2473 · Rua Julita Nogueira Soares, 610</p>',
       '</div>'
     ].join('\n');
 
