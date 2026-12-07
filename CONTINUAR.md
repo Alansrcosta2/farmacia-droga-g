@@ -1,1 +1,199 @@
-IyBDT05USU5VQVIg4oCUIERyb2dhIEcgKHBhcmEgbyBwcsOzeGltbyBhZ2VudGUgLyBwYXJhIG8gQWxhbikKCsOabHRpbWEgYXR1YWxpemHDp8OjbzogMjAyNi0xMi0wNi4gU2l0ZSBhaW5kYSAqKmVtIGNvbnN0cnXDp8OjbyDigJQgTsODTyBsaWJlcmFyKiogYXTDqSBvcyBpdGVucwp2ZXJtZWxob3MgYWJhaXhvIGVzdGFyZW0gcmVzb2x2aWRvcy4gTGVpYSBlc3RlIGFycXVpdm8gYW50ZXMgZGUgbWV4ZXIgZW0gcXVhbHF1ZXIgY29pc2EuCkZvbnRlIGRlIHZlcmRhZGUgZG9zIHByb2JsZW1hczogYEFVRElUT1JJQS1DT01QTEVUQS5tZGAgKDg0IGFjaGFkb3MpIGUKYFBMQU5PLURFLUNPUlJFQ09FUy5tZGAgKGZhc2VzIDAgYSAzLCBjb20gY3JpdMOpcmlvIGRlIHByb250byBwb3IgaXRlbSkg4oCUIGFtYm9zIG5hCnJhaXogZG8gcmVwby4gRXN0ZSBhcnF1aXZvIMOpIG8gcmVzdW1vIGV4ZWN1dGl2bzsgbyBwbGFubyBkZSBjb3JyZcOnw7VlcyDDqSBvIGRldGFsaGUuCgojIyBBIGZhcm3DoWNpYSAoZGFkb3MgY29uZmlybWFkb3MpCgotIERyb2dhIEcsIFNhbnRhIFRlcmV6aW5oYSwgQmVsbyBIb3Jpem9udGUg4oCUICoqUnVhIEp1bGl0YSBOb2d1ZWlyYSBTb2FyZXMsIDYxMCoqLAogIENFUCAzMTM2MC0wNDAsIENOUEogMTAuMzUyLjM5NC8wMDAxLTA5LCBkZXNkZSAyMDA5LgotIFRlbGVmb25lczogV2hhdHNBcHAgKiooMzEpIDk3MTcxLTYyNzQqKiAod2EubWUvNTUzMTk3MTcxNjI3NCkgZSBmaXhvICoqKDMxKSAzNDc2LTI0NzMqKi4KICBJbnN0YWdyYW0gQGRyb2dhZ19zYW50YXRlcmV6aW5oYS4KLSBFbnRyZWdhIGdyw6F0aXMgZW0gU2FudGEgVGVyZXppbmhhIGEgcGFydGlyIGRlIFIkIDEwLCBlbSBhdMOpIDMwIG1pbi4KICBIb3LDoXJpbyBkZSBlbnRyZWdhOiBzZWcgYSBzw6FiLCA5aOKAkzEyOjMwIGUgMTdo4oCTMjBoIChkb21pbmdvIHNvYiBjb25zdWx0YSBubyBXaGF0c0FwcCkuCiAgTG9qYTogc2VnIGEgc8OhYiAwODowMOKAkzIwOjAwLCBkb20gMDk6MDDigJMxMzowMC4KLSBTaXRlOiBodHRwczovL2FsYW5zcmNvc3RhMi5naXRodWIuaW8vZmFybWFjaWEtZHJvZ2EtZy8gKEdpdEh1YiBQYWdlcywgcmVwbwogIGBBbGFuc3Jjb3N0YTIvZmFybWFjaWEtZHJvZ2EtZ2AsIGJyYW5jaCBgbWFpbmApLiDDiSB1bSBQV0EgKGBtYW5pZmVzdC5qc29uYCwgYHN3LmpzYCkuCi0gVmVuZGFzOiB+UiQgNTAuMDAwL23DqnMsIH5SJCAxMC4wMDAvbcOqcyBkZSBlbnRyZWdhLiBBIGZhcm3DoWNpYSBuw6NvIHZhaSBiZW0uCi0gKipBIGZhcm3DoWNpYSDDqSBkYSBmYW3DrWxpYTogcGVydGVuY2UgYW8gbWFyaWRvIGRhIGN1bmhhZGEgZG8gQWxhbiwgcXVlIMOpIGFtaWdvCiAgZGVsZS4gTyBBbGFuIMOpIHByb2dyYW1hZG9yIGUgZXN0w6EgZmF6ZW5kbyBvIHNpdGUgcGFyYSBhanVkYXIg4oCUIG7Do28gw6kgbyBkb25vLioqCiAgUG9yIGlzc28gdHVkbyB0ZW0gcXVlIHNlciBncsOhdGlzIGUgc2ltcGxlcywgZSBvIGJvdC9ncnVwbyBkbyBUZWxlZ3JhbSB0w6ptIHF1ZQogIGZpY2FyIG5hIGNvbnRhIGRhIGZhcm3DoWNpYSwgbsOjbyBuYSBwZXNzb2FsIGRvIEFsYW4uCi0gQWxhbiB1c2Egb3BlbmNvZGUgbm8gUEM7IGPDs3BpYSBsb2NhbCBlbSBgQzpcVXNlcnNcQWxhbiBDb3N0YVxEZXNrdG9wXGZhcm1hY2lhLWRyb2dhLWdgCiAg4oCUICoqcm9kYXIgYGdpdCBwdWxsYCBhbnRlcyBkZSBlZGl0YXIqKiAoYSBjw7NwaWEgbG9jYWwgdml2ZSBhdHLDoXMgZG9zIGNvbW1pdHMpLgoKIyMgUmVncmFzIHF1ZSBOw4NPIHBvZGVtIHF1ZWJyYXIKCjEuICoqTnVuY2EgaW52ZW50YXIgcHJlw6dvLioqIFByZcOnbyBzw7MgdmVtIGRvIGV4cG9ydCBkbyBEbWFzdGVyLgoyLiAqKk8gc2l0ZSBOVU5DQSBtb3N0cmEgcHJlw6dvIGRlIGN1c3RvIOKAlCBzw7MgcHJlw6dvIGRlIHZlbmRhLioqIE8gYXJxdWl2bwogICBgZXN0b3F1ZS1kYXRhLmpzYCB0ZW0gYHByZWNvX2N1c3RvYCBkZSAzMCBpdGVucyBlIDMgcmVtw6lkaW9zIHRhcmphIHByZXRhCiAgIChCUk9NQVpFUEFNLCBMT1JBWkVQQU0sIFRSQU1BRE9MKSBxdWUgbmVtIGVzdMOjbyBubyBjYXTDoWxvZ28uIEVsZSDDqSBww7pibGljbwogICBubyByZXBvIGUgaG9qZSBuZW5odW1hIHDDoWdpbmEgbyBjYXJyZWdhLiAqKk51bmNhIGxpZ2FyIGVzc2UgYXJxdWl2byBubyBzaXRlCiAgIGNvbW8gZXN0w6EqKiDigJQgcHJpbWVpcm8gaGlnaWVuaXphciAodGlyYXIgYHByZWNvX2N1c3RvYCBlIG9zIDMgdGFyamEgcHJldGEpLgogICBBcGFnYXIgbyBhcnF1aXZvIG7Do28gYXBhZ2EgbyBoaXN0w7NyaWNvIGRvIGdpdC4KMy4gQ29udHJvbGFkb3M6ICoqbnVuY2EgZW50cmVnYSoqIOKAlCBzw7MgcmV0aXJhZGEgbmEgbG9qYSBjb20gcmVjZWl0YQogICAobyBgc2NyaXB0LmpzYCBqw6EgZm9yw6dhIHJldGlyYWRhIHF1YW5kbyBow6EgY29udHJvbGFkbyBubyBjYXJyaW5obywgUkRDIDQ0LzIwMDkpLgogICAqKk7Do28gZXhpc3RlIG5lbmh1bSB0YXJqYSBwcmV0YSBubyBjYXTDoWxvZ28qKjogb3MgNCBjb250cm9sYWRvcyBzw6NvIHRhcmphCiAgIHZlcm1lbGhhIEMxIChUcmF6b2RvbmEsIDJ4IEZsdW94ZXRpbmEsIFNlcnRyYWxpbmEgWm9sb2Z0KS4gTnVuY2EgZXNjcmV2ZXIKICAgInRhcmphIHByZXRhIiBwYXJhIGVsZXMuCjQuIEVudHJlZ2Egc8OzIG5vcyBiYWlycm9zIGRhIGxpc3RhIGRvIHNpdGUgKDE1IGJhaXJyb3Mg4oCUIG7Do28gw6kgcmFpbyBlbSBrbSkuCiAgIFJlc3NhY2EgTsODTyBlc3TDoSBuYSBsaXN0YSAoZGVjaXPDo28gcGVuZGVudGUsIHZlciBEMikuCjUuIE8gYm90IC8gc2l0ZSAqKm7Do28qKiBpbmRpY2EgcmVtw6lkaW8gb3UgZG9zZSwgbsOjbyBtdWRhIHJlY2VpdGEsIG7Do28gY29uZmlybWEKICAgcGFnYW1lbnRvLiBOZXNzZXMgY2Fzb3MsIHBhc3NhIHBhcmEgbyBhdGVuZGVudGUgbm8gVGVsZWdyYW0uCjYuIFBhZ2FtZW50byBmaWNhIG5hIG1hcXVpbmluaGEsIG5hIGVudHJlZ2Egb3UgbmEgcmV0aXJhZGEuICoqTmFkYSBkZSBQaXggbmVtCiAgIGxpbmsgZGUgcGFnYW1lbnRvIHByb21ldGlkbyBubyBzaXRlKiog4oCUIG8gc2l0ZSBob2plIHByb21ldGUgUGl4L2xpbmsgZW0gNAogICBsdWdhcmVzIGUgaXNzbyBlc3TDoSBlcnJhZG8gKGFjaGFkbyBDMykuIFNlIG8gY2xpZW50ZSBxdWlzZXIgcGFnYXIgZGUgY2FzYSwKICAgbyBhdGVuZGVudGUgbWFuZGEgbyBsaW5rIGRhIG1hcXVpbmluaGEgb3UgbyBjw7NkaWdvIFBpeCBubyBXaGF0c0FwcCBkZXBvaXMKICAgZGUgY29uZmlybWFyIG8gcGVkaWRvIOKAlCBuYWRhIGF1dG9tw6F0aWNvIG5vIHNpdGUuCjcuIFplcm8gY3VzdG86IHPDsyBmZXJyYW1lbnRhcyBncsOhdGlzLCBzZW0gV2hhdHNBcHAgQVBJIChyaXNjbyBkZSBiYW5pbWVudG8gZG8gbsO6bWVybykuCgojIyBPIHF1ZSBmb2kgZmVpdG8gZW0gMjAyNi0xMi0wNiAoasOhIG5vIGFyLCBuYSBicmFuY2ggbWFpbikKCi0gVGV4dG8gcGVxdWVubyBubyBjZWx1bGFyOiBwaXNvIGRlIDEycHggcsOzdHVsb3MgLyAxNHB4IHRleHRvIC8gMTZweCBjYW1wb3MKICAoYHN0eWxlcy5jc3NgLCBgY29uc3RydWNhby1pbmplY3QuanNgKS4gQSB0ZWxhICJlbSBjb25zdHJ1w6fDo28iIGNvYnJlIGEgbG9qYS4KICBUYW1hbmhvIHJlYWwgZGEgdGVsYSBkZSBjb25zdHJ1w6fDo286IGNhcmQgNDgwcHgsIERST0dBIEcgMzZweCwgdMOtdHVsbyAyMnB4LgotIEdyYWRlIGRlIHByb2R1dG9zIG5vIGNlbHVsYXIgdmlyb3UgMiBjb2x1bmFzOyBoZXJvIGNvbXBhY3RhZG8uCi0gRm90byBkYSByZWNlaXRhOiBib3TDo28gIkVudmlhciBmb3RvIGRhIHJlY2VpdGEiIG5vIGhlcm8gKyBjYXJ0w6NvIG5hIGhvbWUsCiAgYW1ib3MgYWJyZW0gbyBXaGF0c0FwcCBjb20gdGV4dG8gcHJvbnRvLgotICJSZXRpcmUgbm8gYmFsY8OjbyDigJQgZ3LDoXRpcyIgZW0gZGVzdGFxdWUgbmEgaG9tZSArIGxpbmhhIG5vIGJhbm5lciBkZSBlbnRyZWdhLgotIEZhaXhhIGRlIGJlbmVmw61jaW9zOiAiUmV0aXJlIGVtIE5vc3NhIExvamEiIHNhaXUgKGR1cGxpY2F2YSBvIGNhcnTDo28pIGUgZW50cm91CiAgIkZvdG8gZGEgUmVjZWl0YSDigJQgRW52aWUgbm8gV2hhdHNBcHAiLgotIE5vIFBDIGEgZmFpeGEgZGUgYmVuZWbDrWNpb3Mgc29tZSAo4omlNzY5cHgpIHBvcnF1ZSByZXBldGlhIG8gbWVudTogYSBpbmZvcm1hw6fDo28KICDDum5pY2EgZGVsYSBmb2kgcGFyYSBhIGJhcnJhIHN1cGVyaW9yIChlbnRyZWdhIGdyw6F0aXMgKyBob3LDoXJpb3MpIGUgIkVudmlhcgogIHJlY2VpdGEiIGVudHJvdSBubyBtZW51LiBObyBjZWx1bGFyIGEgZmFpeGEgY29udGludWEgY29tbyBjYXJyb3NzZWwgKDIycyksCiAgcG9ycXVlIGzDoSBvIG1lbnUgZmljYSBubyBoYW1idXJnZXIuIE8gYm90w6NvIGRhIHJlY2VpdGEgbsOjbyBlc3RpY2EgbWFpcyBubyBQQy4KLSBDaGVja291dDogcGFkcsOjbyBwYXNzb3UgYSBzZXIgKipFbnRyZWdhKiogKGFudGVzIGVyYSBSZXRpcmFkYSwgc2VtIGzDs2dpY2EsIGrDoSBxdWUKICBvIHNpdGUgdmVuZGUgZW50cmVnYSBlbSAzMCBtaW4pLiBPIGNhcnTDo28gZGUgcmV0aXJhZGEgZSBvIGJhbm5lciBkZSBlbnRyZWdhCiAgcGFzc2FtIGA/cmVjZWJlcj1yZXRpcmFkYWAgLyBgP3JlY2ViZXI9ZW50cmVnYWAsIHNhbHZvIGVtCiAgYGxvY2FsU3RvcmFnZSBkcm9nYV9nX3JlY2ViZXJgIGUgYXBsaWNhZG8gbm8gY2hlY2tvdXQuCi0gIlJhc3RyZWFyIiBzw7MgbW9zdHJhdmEgIlJhc3RyZWFtZW50byBlbSBicmV2ZSIg4oCUIGFnb3JhIGFicmUgbyBXaGF0c0FwcAogIHBlcmd1bnRhbmRvIG8gc3RhdHVzIGRvIHBlZGlkby4KLSBGaWx0cm8gcG9yIHRpcG86IGNvbnRhZ2VtIGRlIHByb2R1dG9zIGVtIGNhZGEgYm90w6NvIChUb2RvcyAxMDUsIE1lZGljYW1lbnRvcyA0MSwKICBDb250cm9sYWRvcyA0LCBEZXJtb2Nvc23DqXRpY29zIDE2LCBWaXRhbWluYXMgMjAsIEhpZ2llbmUgMjQpLCBhdmlzbyBkZQogIGNvbnRyb2xhZG9zIHPDsyBxdWFuZG8gbyBmaWx0cm8gZXN0w6EgYXRpdm8sIHNlbSBzdWJ0w610dWxvIHJlcGV0aWRvLgotIDIyIGZvdG9zIHJlYWlzIGRlIHByb2R1dG9zIGFwbGljYWRhcyAoY29tbWl0IDg3NmE1NTEgZG8gQWxhbikg4oCUIGhvamUgNjMvMTA1IHTDqm0KICBmb3RvIHJlYWwgZSA0MiBhaW5kYSB1c2FtIGEgY2FpeGEgZ2Vuw6lyaWNhLgotICoqQXVkaXRvcmlhIGNvbXBsZXRhIGRvIHNpdGUqKiAoMjEgcMOhZ2luYXMsIHRvZG9zIG9zIGxpbmtzL2JvdMO1ZXMvZm9ybXVsw6FyaW9zLAogIGNlbHVsYXIgKyBQQyk6IDg0IGFjaGFkb3Mg4oCUIDcgY3LDrXRpY29zLCAyNSBhbHRvcywgNDAgbcOpZGlvcywgMTIgYmFpeG9zLgogIFJlbGF0w7NyaW8gZW0gYEFVRElUT1JJQS1DT01QTEVUQS5tZGAgZSBwbGFubyBkZSBjb3JyZcOnw6NvIHByaW9yaXphZG8gZW0KICBgUExBTk8tREUtQ09SUkVDT0VTLm1kYCAoY29tbWl0IDVlMzI5MzQgZG8gQWxhbikuICoqTmVuaHVtIGFjaGFkbyBmb2kKICBjb3JyaWdpZG8gYWluZGEg4oCUIG8gQWxhbiBkaXNzZSAiZXNwZXJhIiBxdWFuZG8gYXMgY29ycmXDp8O1ZXMgaWFtIGNvbWXDp2FyLgogIE7Do28gY29ycmlnaXIgbmFkYSBzZW0gbyBhdmFsIGRlbGUuKioKLSBWZXJzw7VlcyBhdHVhaXM6IGBpbmRleC5odG1sYCB2MjAyNjEyMDZsLCBgc3cuanNgIGRyb2dhZy12MTUuCiAgKipTZW1wcmUgcXVlIG11ZGFyIGBpbmRleC5odG1sYCwgYHN0eWxlcy5jc3NgIG91IGBzY3JpcHQuanNgLCBzdWJpciBhIHZlcnPDo28KICBgP3Y9YCBubyBsaW5rIGRvIGFycXVpdm8gZSBhIGBWRVJTQU9gIGRvIGBzdy5qc2AsIHNlbsOjbyBvIFBXQSBzZXJ2ZSBvIGNhY2hlCiAgdmVsaG8uIEdpdEh1YiBQYWdlcyBkZW1vcmEgYWxndW5zIG1pbnV0b3MgcGFyYSBwdWJsaWNhciBjYWRhIHB1c2gg4oCUIGFiYQogIGFuw7RuaW1hIG1vc3RyYW5kbyBhIHZlcnPDo28gdmVsaGEgw6kgYXRyYXNvIGRlIHB1YmxpY2HDp8OjbywgbsOjbyBlcnJvLioqCgojIyBPcyA3IGNyw610aWNvcyAobyBxdWUgZmFsdGEgcGFyYSBvIHNpdGUgZmljYXIgc2VtIGVycm9zIGdyYXZlcykKCkRldGFsaGUgZSBjcml0w6lyaW8gZGUgcHJvbnRvIGVtIGBQTEFOTy1ERS1DT1JSRUNPRVMubWRgLCBGYXNlIDEuIFJlc3VtbzoKCjEuICoqQzIg4oCUIEhpZ2llbml6YXIgYGVzdG9xdWUtZGF0YS5qc2AgKFBSSU1FSVJPKS4qKiBUaXJhciBgcHJlY29fY3VzdG9gIGUgb3MKICAgMyB0YXJqYSBwcmV0YTsgY29ycmlnaXIgYSBub3RhIGZhbHNhIGRlICJtYXJnZW0gfjYwJSIgZSBhIGNpdGHDp8OjbyBlcnJhZGEgZGEKICAgTGVpIDExLjM0My8yMDA2OyByZXNvbHZlciBxdWFsIHByZcOnbyB2YWxlIChjYXTDoWxvZ28geCBlc3RvcXVlIGRpdmVyZ2VtIGVtCiAgIDI3LzI3KS4gU8OzIGRlcG9pcyBwZW5zYXIgZW0gbGlnYXIgbyBhcnF1aXZvIG5vIHNpdGUuCjIuICoqQzEg4oCUIEJ1c2NhIGUgZmlsdHJvIHPDsyBlbnhlcmdhbSBvcyAyNCBwcmltZWlyb3MgcHJvZHV0b3MuKiogQnVzY2FyCiAgIG9tZXByYXpvbCwgc2VydHJhbGluYSBvdSBhbW94aWNpbGluYSBkw6EgZmFsc28gIm7Do28gZW5jb250cmFkbyI7IFZpdGFtaW5hcyBlCiAgIERlcm1vY29zbcOpdGljb3MgYXBhcmVjZW0gemVyYWRvcy4gRmlsdHJhci9idXNjYXIgdGVtIHF1ZSBzZXIgc29icmUgb3MgZGFkb3MKICAgKGBEUk9HQUdfUFJPRFVUT1NgKSwgbsOjbyBzw7Mgc29icmUgb3MgY2FyZHMgZG8gRE9NLgozLiAqKkM0IOKAlCBDYXJyaW5obyBhcGFnYWRvIGFudGVzIGRvIHBlZGlkbyBleGlzdGlyLioqIGBzYXZlQ2FydChbXSlgIHJvZGEgYW8KICAgYWJyaXIgbyBXaGF0c0FwcCBlIG8gdG9hc3QgIlBlZGlkbyBlbnZpYWRvISIgw6kgZmFsc28g4oCUIG8gcGVkaWRvIHPDsyBleGlzdGUKICAgcXVhbmRvIGEgbWVuc2FnZW0gw6kgZW52aWFkYS4KNC4gKipDMyDigJQgVGlyYXIgUGl4L2xpbmsgZGUgcGFnYW1lbnRvIGRvIHNpdGUqKiAoY2hlY2tvdXQsIG1lbnNhZ2VtIGRvIHBlZGlkbywKICAgdG9hc3QgZSBKU09OLUxEIGBwYXltZW50QWNjZXB0ZWRgKS4gU8OzIG1hcXVpbmluaGEuCjUuICoqQzYg4oCUIEdlbyBkbyBKU09OLUxEIGFwb250YSBwYXJhIG8gbsK6IDQ2NCoqLCBuw6NvIG8gNjEwICg2IHDDoWdpbmFzKS4KICAgQ29ycmV0bzogbGF0IC0xOS44Njk3NywgbG9uIC00NC4wMDY0NC4KNi4gKipDNyDigJQgIlRhcmphIHByZXRhIiBjaXRhZGEgZW0gcGVyZ3VudGFzLmh0bWwgZSBjb21vLWZ1bmNpb25hLmh0bWwqKiAoZSBlbQogICBgUkVHUkFTLUUtU0NSSVBUUy5tZGAgwqcyKSDigJQgdHJvY2FyIHBvciAidGFyamEgdmVybWVsaGEgQzEiLgo3LiAqKkM1IOKAlCBFbGVuY28gZG8gRmFybcOhY2lhIFBvcHVsYXIgZXJyYWRvIGNvbnRyYSBhIGxpc3RhIG9maWNpYWwqKiAoMzUgaXRlbnMKICAgbmEgcMOhZ2luYSwgNDEgb2ZpY2lhaXM6IGZhbHRhbSBpbnN1bGluYSBOUEggZSBvIGJsb2NvIFJpbml0ZSwgZW50cmUgb3V0cm9zKQogICBlIGEgcMOhZ2luYSBudW5jYSBkaXogcXVlIMOpIHPDsyByZXRpcmFkYSBwcmVzZW5jaWFsLgoKRGVwb2lzIGRvcyBjcsOtdGljb3M6IDI1IGFsdG9zLCA0MCBtw6lkaW9zIGUgMTIgYmFpeG9zIGVtIGBBVURJVE9SSUEtQ09NUExFVEEubWRgCmUgYFBMQU5PLURFLUNPUlJFQ09FUy5tZGAgKEZhc2VzIDIgZSAzKSDigJQgdmVyc8O1ZXMgYD92PWAgZGl2ZXJnZW50ZXMsIGdyaWRzIHF1ZQpxdWVicmFtIG5vIGNlbHVsYXIsIHByaXZhY2lkYWRlIGRlc2F0dWFsaXphZGEsIHDDoWdpbmFzIGludGVybmFzIHDDumJsaWNhcywKZG9jdW1lbnRvcyBjb250cmFkaXTDs3Jpb3MsIGNoZWNrb3V0IHNlbSB2YWxpZGHDp8OjbyBkZSBtw61uaW1vL2hvcsOhcmlvLCBlIG8gcmVzdG8uCgojIyBPIHF1ZSBGQUxUQSDigJQgc8OzIG8gQWxhbiAvIG8gZG9ubyAvIG8gUlQgY29uc2VndWVtIChkZWNpc8O1ZXMsIEZhc2UgMCkKCi0gWyBdICoqRDEuIFBhZ2FtZW50byoqOiBkZWNpZGlkbyDigJQgbWFxdWluaW5oYSAodmVyIHJlZ3JhIDYpLiBGYWx0YSBhIG1hcmNhIGRhCiAgICAgIG1hcXVpbmluaGEgZSBzYWJlciBzZSBvIGxpbmsgZGVsYSDDqSBncsOhdGlzLgotIFsgXSAqKkQyLiBSZXNzYWNhKio6IGVudHJlZ2Egb3UgbsOjbz8KLSBbIF0gKipEMy4gRmFybcOhY2lhIFBvcHVsYXIqKjogYSBEcm9nYSBHIMOpIGNyZWRlbmNpYWRhPwotIFsgXSAqKkQ0LiBQYXJjZWxhbWVudG8gZW0gYXTDqSAzeCBzZW0ganVyb3MqKjogZXhpc3RlPyAoU8OzIGFwYXJlY2UgZW0gY29udGF0by5odG1sLikKLSBbIF0gKipENS4gU2VydmnDp29zKio6IGjDoSBlc3RhY2lvbmFtZW50bz8gQXBsaWNhw6fDo28gZW5kb3Zlbm9zYSBlIGN1cmF0aXZvcwogICAgICBjb21wbGV4b3Mgc8OjbyBvZmVyZWNpZG9zPwotIFsgXSAqKkQ2LiBGZXJpYWRvcyBlICJkZXNkZSAyMDA5IioqOiBhYnJlIGVtIGZlcmlhZG9zPyBBIGRhdGEgcHJvY2VkZT8KLSBbIF0gKipENy4gVGFyamEgdmVybWVsaGEqKjogb3MgMTEgcHJvZHV0b3Mgc3VzcGVpdG9zIChQYXJhY2V0YW1vbCwgQUFTLAogICAgICBEaXBpcm9uYSwgSWJ1cHJvZmVubywgTG9yYXRhZGluYSBldGMuKSBzw6NvIHZlbmRhIGxpdnJlPyBTw7MgbyBSVCByZXNvbHZlLgotIFsgXSAqKkQ4LiBQw6FnaW5hcyBpbnRlcm5hcyoqOiBgY29tby1mdW5jaW9uYS5odG1sYCBzYWkgZG8gc2l0ZSBww7pibGljbz8KICAgICAgRGVmaW5pciBkZXN0aW5vIGRlIGByZWxhdG9yaW9gLCBgZ3VpYS1kbWFzdGVyYCwgYGNoZWNrbGlzdC03LWRpYXNgLAogICAgICBgY29uZmVyaXItdGFyamFgIOKAlCBlIHRpcmFyIG8gY8OzZGlnbyBgZHJvZ2FnYCBkb3MgZG9jdW1lbnRvcy4KLSBbIF0gKipEOS4gUHJlw6dvKio6IHZhbGUgbyBjYXTDoWxvZ28gKGBwcm9kdXRvcy1kYXRhLmpzYCkgb3UgbyBgZXN0b3F1ZS1kYXRhLmpzYD8KLSBbIF0gKipEMTAuIFRlbGEgZGUgY29uc3RydcOnw6NvKio6IG1hbnRlciA0ODBweC8zNnB4LzIycHggb3Ugdm9sdGFyIGFvcyA1NjBweC80OHB4LzI4cHg/Ci0gWyBdIEV4cG9ydCBkbyBEbWFzdGVyIGNvbSBwcmXDp28gZSBlc3RvcXVlIGRlIHRvZG9zIG9zIDEwNSBwcm9kdXRvcy4KICAgICAgSG9qZSBzw7MgMjcvMTA1IHTDqm0gcHJlw6dvIGUgbmVuaHVtIG1vc3RyYSBlc3RvcXVlLgotIFsgXSBQZXJmaWwgZGEgZmFybcOhY2lhIG5vIEdvb2dsZSBCdXNpbmVzcyAobsOjbyBleGlzdGUpLgotIFsgXSBSZXNwb25zw6F2ZWwgdMOpY25pY28gKyBDUkYgZSByZWdpc3RybyBkYSBBTlZJU0EgcGFyYSBjb2xvY2FyIG5vIHNpdGUuCi0gWyBdIEZvdG9zIHJlYWlzIGRvcyA0MiBwcm9kdXRvcyBxdWUgYWluZGEgdXNhbSBhIGNhaXhhIGdlbsOpcmljYS4KCiMjIE8gcXVlIEZBTFRBIOKAlCBvIGFnZW50ZSBjb25zZWd1ZSBmYXplciBzb3ppbmhvIChuZXN0YSBvcmRlbSkKCjEuIFsgXSBDcsOtdGljb3MgQzIg4oaSIEMxIOKGkiBDNCDihpIgQzMg4oaSIEM2IOKGkiBDNyDihpIgQzUgKHZlciBGYXNlIDEgZG8gcGxhbm8pLgoyLiBbIF0gQWx0b3MgZSBtw6lkaW9zIGRhcyBGYXNlcyAyIGUgMyBkbyBwbGFubyAodmVyc8O1ZXMsIGdyaWRzLCBwcml2YWNpZGFkZSwKICAgICAgcMOhZ2luYXMgaW50ZXJuYXMsIHVuaWZpY2HDp8OjbyBkbyBQQywgdmFsaWRhw6fDo28gZG8gY2hlY2tvdXQsIHRleHRvcykuCjMuIFsgXSBCb3QgZG8gc2l0ZSArIFRlbGVncmFtICh2ZXIgc2XDp8OjbyBhYmFpeG8pLgo0LiBbIF0gVGVzdGUgZGUgcGVkaWRvIGRlIHBvbnRhIGEgcG9udGEgbm8gY2VsdWxhciAoUzEwIFBsdXMsIDM2MHB4LCByZXRyYXRvKToKICAgICAgYnVzY2FyIHByb2R1dG8sIGFkaWNpb25hciDDoCBsaXN0YSwgY2hlY2tvdXQgY29tIGVudHJlZ2EgZSBjb20gcmV0aXJhZGEsCiAgICAgIGNvbnRyb2xhZG8gZm9yw6dhbmRvIHJldGlyYWRhLCBwZWRpZG8gY2hlZ2FuZG8gbm8gV2hhdHNBcHAgY29tIHByb3RvY29sby4KNS4gWyBdIERlcG9pcyBkZSBsYW7Dp2FyOiBHb29nbGUgQW5hbHl0aWNzLCBldGlxdWV0YXMvcmVzcG9zdGFzIHLDoXBpZGFzIG5vCiAgICAgIFdoYXRzQXBwIEJ1c2luZXNzLCBjYXTDoWxvZ28gbm8gV2hhdHNBcHAuIEJhaXhhIHByaW9yaWRhZGU6IGZpZGVsaWRhZGUsCiAgICAgIGN1cG9ucywgYXZhbGlhw6fDtWVzLCByZWNvbXByYSBlbSAxIHRvcXVlLgoKIyMgQm90IC8gY2hhdCBkbyBzaXRlIChwbGFubyBlbSBgfi93b3Jrc3BhY2UvZmFybWFjaWEtYm90L1BMQU5PLm1kYCkKCi0gQm90IHBvciByZWdyYXMsICoqbsOjbyBwcmVjaXNhIGRlIHRyZWlubyoqOiByZXNwb25kZSBzw7MgcGVsYSBsaXN0YSBkZSBwcmXDp28gZQogIGVzdG9xdWUsIG51bmNhIGludmVudGE7IGNoYW1hIG8gYXRlbmRlbnRlIHF1YW5kbyBvIGNsaWVudGUgcGVkZSBpbmRpY2HDp8OjbyBkZQogIHJlbcOpZGlvL2Rvc2UsIMOpIGNvbnRyb2xhZG8sIMOpIHBhZ2FtZW50bywgbyBwcm9kdXRvIG7Do28gZXN0w6EgbmEgbGlzdGEsIG8KICBjbGllbnRlIHBlZGUgaHVtYW5vIG91IGVsZSBuw6NvIGVudGVuZGUuCi0gQXJxdWl0ZXR1cmE6IGNoYXQgbm8gc2l0ZSAoSFRNTC9KUyBwdXJvKSDihpIgcG9udGUgKipDbG91ZGZsYXJlIFdvcmtlcgogIChwbGFubyBmcmVlKSoqIOKGkiBib3QgZG8gVGVsZWdyYW0g4oaSIGdydXBvIHByaXZhZG8gZGUgYXRlbmRpbWVudG8uIEEgcG9udGUKICBndWFyZGEgbyB0b2tlbiwgcXVlIG51bmNhIGZpY2Egbm8gc2l0ZSBww7pibGljby4gKipOw6NvIHVzYXIgU3VwYWJhc2U6IG8gcGxhbm8KICBncsOhdGlzIHBhdXNhIG8gcHJvamV0byBhcMOzcyA3IGRpYXMgc2VtIHVzby4gTyBXb3JrZXIgZG8gQ2xvdWRmbGFyZSBuw6NvIHBhdXNhLioqCi0gTyBncnVwbyBkZSBhdGVuZGltZW50byDDqSB1bSBncnVwbyAqKnByaXZhZG8qKiBubyBUZWxlZ3JhbSwgc8OzIGNvbSBxdWVtIGF0ZW5kZQogIG5hIGZhcm3DoWNpYSDigJQgbsOjbyDDqSBjYW5hbCwgbmVuaHVtIGNsaWVudGUgZW50cmEgbmVsZS4gQm90IGUgZ3J1cG8gc8OjbyBjcmlhZG9zCiAgKipuYSBjb250YSBkYSBmYXJtw6FjaWEqKiAoZG8gZG9ubyksIG7Do28gbmEgZG8gQWxhbi4KLSBGYWx0YTogY29ycmlnaXIgYSBmaWNoYSAoYGRhZG9zLWRhLWZhcm1hY2lhLXByZWVuY2hpZGEubWRgIG5vIHdvcmtzcGFjZSDigJQgasOhCiAgcHJlZW5jaGlkYSBjb20gbm9tZSwgZW5kZXJlw6dvLCBob3LDoXJpb3MsIHRlbGVmb25lcyBlIGVudHJlZ2E7IHPDsyBmYWx0YSBhCiAgdGFiZWxhIGRvcyAxMCBtYWlzIHZlbmRpZG9zIGNvbSBwcmXDp28gZSBlc3RvcXVlIHJlYWlzKSwgY3JpYXIgbyBib3Qgbm8KICBAQm90RmF0aGVyICh0b2tlbiB2aWEgZmx1eG8gc2VndXJvLCBudW5jYSBlbSBjaGF0KSwgY3JpYXIgbyBncnVwbywgc3ViaXIgYQogIHBvbnRlIG5vIENsb3VkZmxhcmUgZSBjb3BpYXIgYHNpdGUtYm90L2AgcGFyYSBvIHJlcG8uCgojIyBEZWZpbml0aW9uIG9mIGRvbmUgKGFudGVzIGRlIGxpYmVyYXIgbyBzaXRlKQoKLSBbIF0gT3MgNyBjcsOtdGljb3MgZmVjaGFkb3MuCi0gWyBdIGBnaXQgZ3JlcCAtaSAicHJlY29fY3VzdG8iYCB2YXppbzsgYGVzdG9xdWUtZGF0YS5qc2AgaGlnaWVuaXphZG8uCi0gWyBdIEJ1c2NhIGVuY29udHJhIHF1YWxxdWVyIHVtIGRvcyAxMDUgcHJvZHV0b3M7IGNvbnRhZG9yZXMgY29ycmV0b3MuCi0gWyBdIE5lbmh1bWEgbWVuw6fDo28gYSBQaXgvbGluayBkZSBwYWdhbWVudG8gbm8gc2l0ZSBlIG5vIEpTT04tTEQuCi0gWyBdIEdlbyBkbyBKU09OLUxEID0gNjEwIGVtIHRvZGFzIGFzIHDDoWdpbmFzLgotIFsgXSAiVGFyamEgcHJldGEiIHPDsyBvbmRlIGZvciB2ZXJkYWRlOyBSVCB2YWxpZG91IGEgY2xhc3NpZmljYcOnw6NvLgotIFsgXSBGYXJtw6FjaWEgUG9wdWxhciBjb20gNDEgaXRlbnMgZSBhdmlzbyBkZSByZXRpcmFkYSBwcmVzZW5jaWFsLgotIFsgXSBWZXJzw7VlcyBgP3Y9YCBpZ3VhaXMgZSBgc3cuanNgIGF0dWFsaXphZG8gZW0gdG9kYXMgYXMgcMOhZ2luYXMuCi0gWyBdIFDDoWdpbmFzIGludGVybmFzIGZvcmEgZG8gcMO6YmxpY28gKG91IGRlY2lzw6NvIHJlZ2lzdHJhZGEpLgotIFsgXSBQcml2YWNpZGFkZSByZWZsZXRlIG9zIGRhZG9zIHJlYWxtZW50ZSBjb2xldGFkb3MgZSB0ZW0gRFBPLgotIFsgXSBEb2N1bWVudG9zIChQTEFOTywgUFJFQ0FJU0FPLCBSRUdSQVMsIENPTlRJTlVBUikgY29uc2lzdGVudGVzIGNvbSBvIGPDs2RpZ28uCi0gWyBdIEJvdCBkbyBzaXRlIG5vIGFyIGNvbSBkYWRvcyByZWFpcyBlIGdydXBvIGRlIGF0ZW5kaW1lbnRvIGZ1bmNpb25hbmRvLgoKIyMgRG9jdW1lbnRvcyBkbyByZXBvIHF1ZSBqw6EgZGl6ZW0gbyBxdWUgZmFsdGEKCmBBVURJVE9SSUEtQ09NUExFVEEubWRgLCBgUExBTk8tREUtQ09SUkVDT0VTLm1kYCwgYFBMQU5PLURFLUxBTkNBTUVOVE8ubWRgLApgUFJFQ0FJU0FPLURPLVNJVEUubWRgLCBgUEFHQU1FTlRPLm1kYCwgYENPTkZFUklSLVRBUkpBLm1kYCwKYFJFR1JBUy1FLVNDUklQVFMubWRgLCBgZ3VpYS1kbWFzdGVyLmh0bWxgLCBgY2hlY2tsaXN0LTctZGlhcy5odG1sYC4KQW50ZXMgZGUgbGFuw6dhciwgc2VndWlyIG8gY2hlY2tsaXN0IGRlIHB1YmxpY2HDp8OjbyBkbyBgUExBTk8tREUtTEFOQ0FNRU5UTy5tZGAKKHByZcOnb3MgcHJlZW5jaGlkb3MsIHRlc3RlIGRlIGNvbnRyb2xhZG8gYmxvcXVlYW5kbyBlbnRyZWdhLCB0ZXN0ZSBkZQpiYWlycm9zLCBwZXJmaWwgbm8gR29vZ2xlLCBgY29uc3RydWNhby5qc2AgZW0gYGZhbHNlYCwgcmVtb3ZlciBgbm9pbmRleGAsCmF2aXNhciBubyBJbnN0YWdyYW0vV2hhdHNBcHApLgo=
+# CONTINUAR — Droga G (para o próximo agente / para o Alan)
+
+Última atualização: 2026-12-06. Site ainda **em construção — NÃO liberar** até os itens
+vermelhos abaixo estarem resolvidos. Leia este arquivo antes de mexer em qualquer coisa.
+Fonte de verdade dos problemas: `AUDITORIA-COMPLETA.md` (84 achados) e
+`PLANO-DE-CORRECOES.md` (fases 0 a 3, com critério de pronto por item) — ambos na
+raiz do repo. Este arquivo é o resumo executivo; o plano de correções é o detalhe.
+
+## A farmácia (dados confirmados)
+
+- Droga G, Santa Terezinha, Belo Horizonte — **Rua Julita Nogueira Soares, 610**,
+  CEP 31360-040, CNPJ 10.352.394/0001-09, desde 2009.
+- Telefones: WhatsApp **(31) 97171-6274** (wa.me/5531971716274) e fixo **(31) 3476-2473**.
+  Instagram @drogag_santaterezinha.
+- Entrega grátis em Santa Terezinha a partir de R$ 10, em até 30 min.
+  Horário de entrega: seg a sáb, 9h–12:30 e 17h–20h (domingo sob consulta no WhatsApp).
+  Loja: seg a sáb 08:00–20:00, dom 09:00–13:00.
+- Site: https://alansrcosta2.github.io/farmacia-droga-g/ (GitHub Pages, repo
+  `Alansrcosta2/farmacia-droga-g`, branch `main`). É um PWA (`manifest.json`, `sw.js`).
+- Vendas: ~R$ 50.000/mês, ~R$ 10.000/mês de entrega. A farmácia não vai bem.
+- **A farmácia é da família: pertence ao marido da cunhada do Alan, que é amigo
+  dele. O Alan é programador e está fazendo o site para ajudar — não é o dono.**
+  Por isso tudo tem que ser grátis e simples, e o bot/grupo do Telegram têm que
+  ficar na conta da farmácia, não na pessoal do Alan.
+- Alan usa opencode no PC; cópia local em `C:\Users\Alan Costa\Desktop\farmacia-droga-g`
+  — **rodar `git pull` antes de editar** (a cópia local vive atrás dos commits).
+
+## Regras que NÃO podem quebrar
+
+1. **Nunca inventar preço.** Preço só vem do export do Dmaster.
+2. **O site NUNCA mostra preço de custo — só preço de venda.** O arquivo
+   `estoque-data.js` tem `preco_custo` de 30 itens e 3 remédios tarja preta
+   (BROMAZEPAM, LORAZEPAM, TRAMADOL) que nem estão no catálogo. Ele é público
+   no repo e hoje nenhuma página o carrega. **Nunca ligar esse arquivo no site
+   como está** — primeiro higienizar (tirar `preco_custo` e os 3 tarja preta).
+   Apagar o arquivo não apaga o histórico do git.
+3. Controlados: **nunca entrega** — só retirada na loja com receita
+   (o `script.js` já força retirada quando há controlado no carrinho, RDC 44/2009).
+   **Não existe nenhum tarja preta no catálogo**: os 4 controlados são tarja
+   vermelha C1 (Trazodona, 2x Fluoxetina, Sertralina Zoloft). Nunca escrever
+   "tarja preta" para eles.
+4. Entrega só nos bairros da lista do site (15 bairros — não é raio em km).
+   Ressaca NÃO está na lista (decisão pendente, ver D2).
+5. O bot / site **não** indica remédio ou dose, não muda receita, não confirma
+   pagamento. Nesses casos, passa para o atendente no Telegram.
+6. Pagamento fica na maquininha, na entrega ou na retirada. **Nada de Pix nem
+   link de pagamento prometido no site** — o site hoje promete Pix/link em 4
+   lugares e isso está errado (achado C3). Se o cliente quiser pagar de casa,
+   o atendente manda o link da maquininha ou o código Pix no WhatsApp depois
+   de confirmar o pedido — nada automático no site.
+7. Zero custo: só ferramentas grátis, sem WhatsApp API (risco de banimento do número).
+
+## O que foi feito em 2026-12-06 (já no ar, na branch main)
+
+- Texto pequeno no celular: piso de 12px rótulos / 14px texto / 16px campos
+  (`styles.css`, `construcao-inject.js`). A tela "em construção" cobre a loja.
+  Tamanho real da tela de construção: card 480px, DROGA G 36px, título 22px.
+- Grade de produtos no celular virou 2 colunas; hero compactado.
+- Foto da receita: botão "Enviar foto da receita" no hero + cartão na home,
+  ambos abrem o WhatsApp com texto pronto.
+- "Retire no balcão — grátis" em destaque na home + linha no banner de entrega.
+- Faixa de benefícios: "Retire em Nossa Loja" saiu (duplicava o cartão) e entrou
+  "Foto da Receita — Envie no WhatsApp".
+- No PC a faixa de benefícios some (≥769px) porque repetia o menu: a informação
+  única dela foi para a barra superior (entrega grátis + horários) e "Enviar
+  receita" entrou no menu. No celular a faixa continua como carrossel (22s),
+  porque lá o menu fica no hamburger. O botão da receita não estica mais no PC.
+- Checkout: padrão passou a ser **Entrega** (antes era Retirada, sem lógica, já que
+  o site vende entrega em 30 min). O cartão de retirada e o banner de entrega
+  passam `?receber=retirada` / `?receber=entrega`, salvo em
+  `localStorage droga_g_receber` e aplicado no checkout.
+- "Rastrear" só mostrava "Rastreamento em breve" — agora abre o WhatsApp
+  perguntando o status do pedido.
+- Filtro por tipo: contagem de produtos em cada botão (Todos 105, Medicamentos 41,
+  Controlados 4, Dermocosméticos 16, Vitaminas 20, Higiene 24), aviso de
+  controlados só quando o filtro está ativo, sem subtítulo repetido.
+- 22 fotos reais de produtos aplicadas (commit 876a551 do Alan) — hoje 63/105 têm
+  foto real e 42 ainda usam a caixa genérica.
+- **Auditoria completa do site** (21 páginas, todos os links/botões/formulários,
+  celular + PC): 84 achados — 7 críticos, 25 altos, 40 médios, 12 baixos.
+  Relatório em `AUDITORIA-COMPLETA.md` e plano de correção priorizado em
+  `PLANO-DE-CORRECOES.md` (commit 5e32934 do Alan). **Nenhum achado foi
+  corrigido ainda — o Alan disse "espera" quando as correções iam começar.
+  Não corrigir nada sem o aval dele.**
+- Versões atuais: `index.html` v20261206l, `sw.js` drogag-v15.
+  **Sempre que mudar `index.html`, `styles.css` ou `script.js`, subir a versão
+  `?v=` no link do arquivo e a `VERSAO` do `sw.js`, senão o PWA serve o cache
+  velho. GitHub Pages demora alguns minutos para publicar cada push — aba
+  anônima mostrando a versão velha é atraso de publicação, não erro.**
+
+## Os 7 críticos (o que falta para o site ficar sem erros graves)
+
+Detalhe e critério de pronto em `PLANO-DE-CORRECOES.md`, Fase 1. Resumo:
+
+1. **C2 — Higienizar `estoque-data.js` (PRIMEIRO).** Tirar `preco_custo` e os
+   3 tarja preta; corrigir a nota falsa de "margem ~60%" e a citação errada da
+   Lei 11.343/2006; resolver qual preço vale (catálogo x estoque divergem em
+   27/27). Só depois pensar em ligar o arquivo no site.
+2. **C1 — Busca e filtro só enxergam os 24 primeiros produtos.** Buscar
+   omeprazol, sertralina ou amoxicilina dá falso "não encontrado"; Vitaminas e
+   Dermocosméticos aparecem zerados. Filtrar/buscar tem que ser sobre os dados
+   (`DROGAG_PRODUTOS`), não só sobre os cards do DOM.
+3. **C4 — Carrinho apagado antes do pedido existir.** `saveCart([])` roda ao
+   abrir o WhatsApp e o toast "Pedido enviado!" é falso — o pedido só existe
+   quando a mensagem é enviada.
+4. **C3 — Tirar Pix/link de pagamento do site** (checkout, mensagem do pedido,
+   toast e JSON-LD `paymentAccepted`). Só maquininha.
+5. **C6 — Geo do JSON-LD aponta para o nº 464**, não o 610 (6 páginas).
+   Correto: lat -19.86977, lon -44.00644.
+6. **C7 — "Tarja preta" citada em perguntas.html e como-funciona.html** (e em
+   `REGRAS-E-SCRIPTS.md` §2) — trocar por "tarja vermelha C1".
+7. **C5 — Elenco do Farmácia Popular errado contra a lista oficial** (35 itens
+   na página, 41 oficiais: faltam insulina NPH e o bloco Rinite, entre outros)
+   e a página nunca diz que é só retirada presencial.
+
+Depois dos críticos: 25 altos, 40 médios e 12 baixos em `AUDITORIA-COMPLETA.md`
+e `PLANO-DE-CORRECOES.md` (Fases 2 e 3) — versões `?v=` divergentes, grids que
+quebram no celular, privacidade desatualizada, páginas internas públicas,
+documentos contraditórios, checkout sem validação de mínimo/horário, e o resto.
+
+## O que FALTA — só o Alan / o dono / o RT conseguem (decisões, Fase 0)
+
+- [ ] **D1. Pagamento**: decidido — maquininha (ver regra 6). Falta a marca da
+      maquininha e saber se o link dela é grátis.
+- [ ] **D2. Ressaca**: entrega ou não?
+- [ ] **D3. Farmácia Popular**: a Droga G é credenciada?
+- [ ] **D4. Parcelamento em até 3x sem juros**: existe? (Só aparece em contato.html.)
+- [ ] **D5. Serviços**: há estacionamento? Aplicação endovenosa e curativos
+      complexos são oferecidos?
+- [ ] **D6. Feriados e "desde 2009"**: abre em feriados? A data procede?
+- [ ] **D7. Tarja vermelha**: os 11 produtos suspeitos (Paracetamol, AAS,
+      Dipirona, Ibuprofeno, Loratadina etc.) são venda livre? Só o RT resolve.
+- [ ] **D8. Páginas internas**: `como-funciona.html` sai do site público?
+      Definir destino de `relatorio`, `guia-dmaster`, `checklist-7-dias`,
+      `conferir-tarja` — e tirar o código `drogag` dos documentos.
+- [ ] **D9. Preço**: vale o catálogo (`produtos-data.js`) ou o `estoque-data.js`?
+- [ ] **D10. Tela de construção**: manter 480px/36px/22px ou voltar aos 560px/48px/28px?
+- [ ] Export do Dmaster com preço e estoque de todos os 105 produtos.
+      Hoje só 27/105 têm preço e nenhum mostra estoque.
+- [ ] Perfil da farmácia no Google Business (não existe).
+- [ ] Responsável técnico + CRF e registro da ANVISA para colocar no site.
+- [ ] Fotos reais dos 42 produtos que ainda usam a caixa genérica.
+
+## O que FALTA — o agente consegue fazer sozinho (nesta ordem)
+
+1. [ ] Críticos C2 → C1 → C4 → C3 → C6 → C7 → C5 (ver Fase 1 do plano).
+2. [ ] Altos e médios das Fases 2 e 3 do plano (versões, grids, privacidade,
+      páginas internas, unificação do PC, validação do checkout, textos).
+3. [ ] Bot do site + Telegram (ver seção abaixo).
+4. [ ] Teste de pedido de ponta a ponta no celular (S10 Plus, 360px, retrato):
+      buscar produto, adicionar à lista, checkout com entrega e com retirada,
+      controlado forçando retirada, pedido chegando no WhatsApp com protocolo.
+5. [ ] Depois de lançar: Google Analytics, etiquetas/respostas rápidas no
+      WhatsApp Business, catálogo no WhatsApp. Baixa prioridade: fidelidade,
+      cupons, avaliações, recompra em 1 toque.
+
+## Bot / chat do site (plano em `~/workspace/farmacia-bot/PLANO.md`)
+
+- Bot por regras, **não precisa de treino**: responde só pela lista de preço e
+  estoque, nunca inventa; chama o atendente quando o cliente pede indicação de
+  remédio/dose, é controlado, é pagamento, o produto não está na lista, o
+  cliente pede humano ou ele não entende.
+- Arquitetura: chat no site (HTML/JS puro) → ponte **Cloudflare Worker
+  (plano free)** → bot do Telegram → grupo privado de atendimento. A ponte
+  guarda o token, que nunca fica no site público. **Não usar Supabase: o plano
+  grátis pausa o projeto após 7 dias sem uso. O Worker do Cloudflare não pausa.**
+- O grupo de atendimento é um grupo **privado** no Telegram, só com quem atende
+  na farmácia — não é canal, nenhum cliente entra nele. Bot e grupo são criados
+  **na conta da farmácia** (do dono), não na do Alan.
+- Falta: corrigir a ficha (`dados-da-farmacia-preenchida.md` no workspace — já
+  preenchida com nome, endereço, horários, telefones e entrega; só falta a
+  tabela dos 10 mais vendidos com preço e estoque reais), criar o bot no
+  @BotFather (token via fluxo seguro, nunca em chat), criar o grupo, subir a
+  ponte no Cloudflare e copiar `site-bot/` para o repo.
+
+## Definition of done (antes de liberar o site)
+
+- [ ] Os 7 críticos fechados.
+- [ ] `git grep -i "preco_custo"` vazio; `estoque-data.js` higienizado.
+- [ ] Busca encontra qualquer um dos 105 produtos; contadores corretos.
+- [ ] Nenhuma menção a Pix/link de pagamento no site e no JSON-LD.
+- [ ] Geo do JSON-LD = 610 em todas as páginas.
+- [ ] "Tarja preta" só onde for verdade; RT validou a classificação.
+- [ ] Farmácia Popular com 41 itens e aviso de retirada presencial.
+- [ ] Versões `?v=` iguais e `sw.js` atualizado em todas as páginas.
+- [ ] Páginas internas fora do público (ou decisão registrada).
+- [ ] Privacidade reflete os dados realmente coletados e tem DPO.
+- [ ] Documentos (PLANO, PRECAISAO, REGRAS, CONTINUAR) consistentes com o código.
+- [ ] Bot do site no ar com dados reais e grupo de atendimento funcionando.
+
+## Documentos do repo que já dizem o que falta
+
+`AUDITORIA-COMPLETA.md`, `PLANO-DE-CORRECOES.md`, `PLANO-DE-LANCAMENTO.md`,
+`PRECAISAO-DO-SITE.md`, `PAGAMENTO.md`, `CONFERIR-TARJA.md`,
+`REGRAS-E-SCRIPTS.md`, `guia-dmaster.html`, `checklist-7-dias.html`.
+Antes de lançar, seguir o checklist de publicação do `PLANO-DE-LANCAMENTO.md`
+(preços preenchidos, teste de controlado bloqueando entrega, teste de
+bairros, perfil no Google, `construcao.js` em `false`, remover `noindex`,
+avisar no Instagram/WhatsApp).
